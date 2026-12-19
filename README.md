@@ -1,6 +1,6 @@
 # HyperOS VPN Speed Fix
 
-**Package:** `io.antigem.hyperosvpnspeedfix`  
+**Package:** `io.github.asifariyan.hyperosvpnspeedfix`  
 **Target Scope:** System UI (`com.android.systemui`)  
 **Min SDK:** Android 12 (API 31)+ *(Tested on HyperOS 1.0.3, Android 13 — POCO F3)*
 

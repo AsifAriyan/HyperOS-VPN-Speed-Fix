@@ -1,4 +1,4 @@
-package io.antigem.hyperosvpnspeedfix;
+package io.github.asifariyan.hyperosvpnspeedfix;
 
 import android.content.Context;
 import android.net.ConnectivityManager;
